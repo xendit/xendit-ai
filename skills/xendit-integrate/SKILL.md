@@ -92,6 +92,7 @@ IMPORTANT: Referenced files are local, relative to this file. Not remote files.
 | XenPlatform      | `./references/xenplatform.md`   | For creating and manipulating subaccounts, transfers, and split payments.                                                                                                            |
 | Transactions     | `./references/transactions.md`  | Fetch account transaction history.                                                                                                                                                   |
 | Balance          | `./references/balance.md`       | Fetch account balances.                                                                                                                                                              |
+| Migration        | `./references/migration.md`     | Moving an existing integration from a legacy API to the current stack (per-channel APIs, Payment API v2, Invoices, Subscriptions v1, xendit.js, XenPlatform v2 accounts).             |
 
 ## Subaccounts
 
@@ -110,3 +111,5 @@ API reference docs contain openapi specs. They are large, avoid reading the whol
 ## Legacy APIs
 
 APIs not documented here are legacy. Do not use for new integrations.
+
+If the user already has a legacy integration (for example `/ewallets`, `/qr_codes`, `/callback_virtual_accounts`, `/credit_card_charges`, Payment API v2, `/v2/invoices`, Subscriptions `api-version: 2022-04-10`, `xendit.js`, or `POST /v2/accounts`), read `./references/migration.md` before changing it.
